@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Link Generator</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 40px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 100px auto; 
+            background: rgba(255,255,255,0.1); 
+            padding: 30px; 
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔗 Генератор ссылок</h1>
+        <p>Сервис работает через Telegram бота</p>
+        <p><strong>Домен:</strong> polite-lily-cef6e6.netlify.app</p>
+    </div>
+
+    <script>
+        // Простая обработка ссылок
+        const path = window.location.pathname;
+        if (path.startsWith('/link/')) {
+            const linkCode = path.replace('/link/', '');
+            console.log('Подождите 10 секунд для получения файла', linkCode);
+            
+            // Здесь будет отправка в Telegram
+            setTimeout(() => {
+                alert('Вас обманули ): ' + linkCode);
+                window.location.href = 'https://google.com'; // Редирект
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
